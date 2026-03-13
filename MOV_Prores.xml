@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<JobDescr Description="FTC UI (Preset: Preset-20260313-133557)" JobTag="" NumberOfRetries="2" Priority="5" ProcessArchitecture="x64" Submitter="Cambria">
+  <Job Type="MediaGeneric">
+    <Filters />
+    <Settings>
+      <MuxerSettings AVInterleavingFrames="10" AutoSplitAudioChannel="0" CCType="0" ChannelLayout="" ColorPrimaries="ITU-R BT.709" FileConflictResolveOption="AppendToFilename" ItunesMetaStrings="" ManufacturerCode="" MatrixCoefficients="ITU-R BT.709" MetaStrings="" MuxerName="Muxer - MOV" Name="Mux1" OutputFilename="C:\Users\Public\Documents\CapellaOutput\Preset-20260313-133557.mov" OutputFilenameExtension="mov" TransferCharacteristics="ITU-R BT.709" Type="MP4" UseSourceColorInfo="0" VideoCodecOverride="" WriteChannelLayout="0" WriteColorInfo="0" WriteEncoderVersion="1" moovAtStart="0" timescale="0" writeTMCDTrack="0" />
+      <EncoderSettings ColorMatrix="2" ColorPrimaries="1" ConstantQuantizer="4" EncoderName="Video Encoder - PRORES" FrameHeight="Same as Source" FrameRate="Same as Source" FrameWidth="Same as Source" Interlacing="Progressive" Name="VideoEnc1" NbOfEncoderThreads="0" PixelAspectRatioHor="1" PixelAspectRatioVer="1" Profile="2" QuantizerMode="Variable" TransferCharacteristics="1" Type="Video" Vendor="CAPL" VideoAspectRatio="16:9" />
+      <EncoderSettings AudioPurpose="0" BitrateKbps="128" BitrateMode="0" BitsPerSample="16" EncoderName="Audio Encoder - AAC" HEMode="0" HeaderType="0" HighFrequencyCutOff="1" IndependentChannels="0" LanguageCode="eng" MPEGVersion="0" Name="AudioEnc1" NbOfChannels="2" SampleRate="48000" Type="Audio" UseAudioPurpose="0" UseCRC="1" UseLFEFiltering="1" UseTNS="1" />
+    </Settings>
+    <UploadSettings Use="0">
+      <Action Perform="" Trigger="" />
+    </UploadSettings>
+    <PostTask CheckExitCode="0" CommandLine="" ExitCodeList="" TaskTimeOut="30000" Type="PostConversion" />
+    <Notifications>
+      <EmailSetting EmailPassword="" EmailPort="587" EmailSMTPAddr="gmail" EmailSenderEmailAddr="" EmailSenderName="asdfasdf@gmail.ocm" EmailUseAnonymousSmtp="false" EmailUseSSL="true" EmailUsername="" />
+    </Notifications>
+    <Script AnalysisMode="Normal" CompressedAnalysisLengthSec="30" Content="" PerformCompressedAnalysis="0" TaskTimeOut="10000" Type="Python" Use="0">
+      <Analysis AnalyzeSceneChanges="0" AnalyzeVideoCadence="0" AutoCrop="0" AverageComplexity="0" BlackFrameDetection="0" BlackFrameDetectionLumaThreshold="24" ClosedCaptionDecode="0" DetectDurationLimit="-1" DetectionMode="best" ExpandedDetectionLimit="30" FindFaces="0" FindFacesIntervalSec="5" Loudness="0" LoudnessMode="0" LoudnessRange="0" MaximumCompatibility="1" OCR="0" OCR2NbOfThreads="5" OCR2SamplingFrameRate1="3" OCR2SamplingFrameRate2="3" OCR2TextColorHint="White;LightYellow" OCRMode="NonScrollingText" OCRPreProcessMode="Gamma" OCRPreScalingMode="5_SD_ORG" OCRSamplingFrameRate="5" OCRTesseractDir="" OCRTesseractLang="eng" OCRTextNM1File="" OCRTextNM2File="" OffsetBottom="0" OffsetLeft="0" OffsetRight="0" OffsetTop="0" PSNRThreshold="30" PeakComplexity="0" PeakComplexityDuration="10;30" PerFrameComplexityCSV="" PerFrameComplexityMode="fast" ReferenceSourcePath="" ReferenceSourcePath2="" ReferenceSourcePath3="" ReferenceSourcePath4="" ReferenceSourcePath5="" ReferenceSourcePath6="" ReferenceSourcePath7="" ReferenceSourcePath8="" SCTE35="0" ShortTermLoudnessMax="0" ShotChange="0" ShotChangeSensitivity="50" TruePeakValue="0" UseExpandedDetection="1" VideoMatch="0" WriteTimedTextWithOP47="0" />
+    </Script>
+    <TranscodingPreferences AudioTrackHandling="FailOnMissingSourceTrack" AutoColorSpaceAdjustment="Disabled" CopySourceFolder="" CopySourceOnFail="0" DeinterlacerMode="Best" DeleteOutputOnFail="0" DownscaleMode="Best" ErrorHandlingPrefSource="ApplicationDefaults" FRCMode="Auto" FRCMotionCompensationStrength="Dynamic50" MoveToFolder="" ProcessArchitecture="Auto" PulldownMode="2:3:2:3" SourceDolbyEDecode="DecodeIfLicensed" SourceErrorTolerancePerMin="0" SourceFileHandlingPrefSource="ApplicationDefaults" SourcePostSync="DiscardAudio" SourcePreSync="PreserveAudio_AddBlackFrames" StandardsConversionPrefSource="ApplicationDefaults" StitchSourceVideoPassthroughOption="DoNotReEncode" TimeStretchMode="1" VBIPreservation="PreserveIfOutputHasVBI" />
+    <Output Mux="Mux1">
+      <OutStream Enc="VideoEnc1" InStreamIndex="0" InStreamType="Video" OutStreamID="" StreamSrc="Src1" />
+      <OutStream Enc="AudioEnc1" InStreamIndex="0" InStreamType="Audio" Language="eng" OutStreamID="" StreamSrc="Src1" />
+    </Output>
+    <Source Location="\\fs\MediaENG\MP4\Juno.mp4" Name="Src1" />
+    <Credentials />
+  </Job>
+</JobDescr>
