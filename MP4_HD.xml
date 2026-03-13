@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<JobDescr Description="FTC UI (Preset: Preset-20260311-215834)" JobTag="" NumberOfRetries="2" Priority="5" Submitter="Cambria" aws_access_key_id="AKIAU62S3V54PEO" aws_secret_access_key="waASW6WZ8BgQef">
+  <Job Type="MediaGeneric">
+    <Filters />
+    <Settings>
+      <MuxerSettings AVInterleavingFrames="10" CCType="0" ColorPrimaries="ITU-R BT.709" FileConflictResolveOption="AppendToFilename" FragmentDurationFrames="120" Fragmented="0" ItunesMetaStrings="" ManufacturerCode="" MatrixCoefficients="ITU-R BT.709" MuxerName="Muxer - MP4" Name="Mux1" OutputFilename="C:\Users\Public\Documents\CapellaOutput\Juno_Preset-20260311-215834.mp4" OutputFilenameExtension="mp4" PerFragmentSIDX="0" TransferCharacteristics="ITU-R BT.709" Type="MP4" UseHEV1="0" UseSourceColorInfo="0" VideoCodecOverride="" WriteByteRangeFile="0" WriteColorInfo="0" WriteEncoderVersion="1" keepSPSPPS="0" moovAtStart="0" timescale="0" writeTMCDTrack="0" />
+      <EncoderSettings AFD="0" AQMode="3" AQStrength="1" AdaptiveBFrameMode="1" Architecture="Auto" BFrames="3" BFramesPyramid="0" BitDepth="8" BitrateKbps="2500" CABAC="1" CCType="0" ColorMatrix="0" ColorPrimaries="0" DeblockAlpha="0" DeblockBeta="0" EncoderName="Video Encoder - H264 (x264)" FastPSkip="1" FixedLengthGOP="0" FixedLengthGOPWithSceneChange="0" FrameHeight="Same as Source" FrameRate="Same as Source" FrameSizeException0="1920_1080as1440_1080" FrameWidth="Same as Source" GOPMode="0" InitVBVFullness="0.9" Interlacing="Progressive" Level="-1" LookaheadThreads="0" MEHRange="16" MaxCPBRateKbps="8000" MaxCPBSizeKbits="5000" MaxGOP="60" MaxGOPSeconds="2" MinGOP="1" MinGOPSeconds="0.1" Name="VideoEnc1" NoiseReduction="0" OpenGOP="0" PPSRepeat="PerGOP" ParallelEnc="0" PixelAspectRatioHor="1" PixelAspectRatioVer="1" Profile="100" QualityValue="23" RCMode="CBR" RateControlLookahead="50" RefNum="5" SliceNum="1" SubpixelMotionEstimation="8" Trans8x8="1" TransferCharacteristics="0" Tune="None" Type="Video" VideoAspectRatio="16:9" VideoFormat="5" WeightedPredictionBFrames="1" WeightedPredictionPFrames="1" WriteTimecode="0" WriteX264IdentifierSEI="1" XMEMode="umh" YUVFormat="420" />
+      <EncoderSettings AudioPurpose="0" BitrateKbps="128" BitrateMode="0" BitsPerSample="16" EncoderName="Audio Encoder - AAC" HEMode="0" HeaderType="0" HighFrequencyCutOff="1" IndependentChannels="0" LanguageCode="eng" MPEGVersion="0" Name="AudioEnc1" NbOfChannels="2" SampleRate="48000" Type="Audio" UseAudioPurpose="0" UseCRC="1" UseLFEFiltering="1" UseTNS="1" />
+    </Settings>
+    <UploadSettings Use="0">
+      <Action Perform="" Trigger="" />
+    </UploadSettings>
+    <PostTask CheckExitCode="0" CommandLine="" ExitCodeList="" TaskTimeOut="30000" Type="PostConversion" />
+    <Notifications>
+      <EmailSetting EmailPassword="" EmailPort="587" EmailSMTPAddr="" EmailSenderEmailAddr="" EmailSenderName="" EmailUseAnonymousSmtp="false" EmailUseSSL="true" EmailUsername="" />
+    </Notifications>
+    <Script AnalysisMode="Normal" CompressedAnalysisLengthSec="30" Content="" PerformCompressedAnalysis="0" TaskTimeOut="10000" Type="Python" Use="0">
+      <Analysis AnalyzeSceneChanges="0" AnalyzeVideoCadence="0" AutoCrop="0" AverageComplexity="0" BlackFrameDetection="0" BlackFrameDetectionLumaThreshold="24" ClosedCaptionDecode="0" DetectDurationLimit="-1" DetectionMode="best" ExpandedDetectionLimit="30" FindFaces="0" FindFacesIntervalSec="5" Loudness="0" LoudnessMode="0" LoudnessRange="0" MaximumCompatibility="1" OCR="0" OCR2NbOfThreads="5" OCR2SamplingFrameRate1="3" OCR2SamplingFrameRate2="3" OCR2TextColorHint="White;LightYellow" OCRMode="NonScrollingText" OCRPreProcessMode="Gamma" OCRPreScalingMode="5_SD_ORG" OCRSamplingFrameRate="5" OCRTesseractDir="" OCRTesseractLang="eng" OCRTextNM1File="" OCRTextNM2File="" OffsetBottom="0" OffsetLeft="0" OffsetRight="0" OffsetTop="0" PSNRThreshold="30" PeakComplexity="0" PeakComplexityDuration="10;30" PerFrameComplexityCSV="" PerFrameComplexityMode="fast" ReferenceSourcePath="" ReferenceSourcePath2="" ReferenceSourcePath3="" ReferenceSourcePath4="" ReferenceSourcePath5="" ReferenceSourcePath6="" ReferenceSourcePath7="" ReferenceSourcePath8="" SCTE35="0" ShortTermLoudnessMax="0" ShotChange="0" ShotChangeSensitivity="50" TruePeakValue="0" UseExpandedDetection="1" VideoMatch="0" WriteTimedTextWithOP47="0" />
+    </Script>
+    <TranscodingPreferences AudioTrackHandling="FailOnMissingSourceTrack" AutoColorSpaceAdjustment="Disabled" CopySourceFolder="" CopySourceOnFail="0" DeinterlacerMode="Best" DeleteOutputOnFail="0" DownscaleMode="Best" ErrorHandlingPrefSource="ApplicationDefaults" FRCMode="Auto" FRCMotionCompensationStrength="Dynamic50" MoveToFolder="" ProcessArchitecture="Auto" PulldownMode="2:3:2:3" SourceDolbyEDecode="DecodeIfLicensed" SourceErrorTolerancePerMin="0" SourceFileHandlingPrefSource="ApplicationDefaults" SourcePostSync="DiscardAudio" SourcePreSync="PreserveAudio_AddBlackFrames" StandardsConversionPrefSource="ApplicationDefaults" StitchSourceVideoPassthroughOption="DoNotReEncode" TimeStretchMode="1" VBIPreservation="PreserveIfOutputHasVBI" />
+    <Output Mux="Mux1">
+      <OutStream Enc="VideoEnc1" InStreamIndex="0" InStreamType="Video" OutStreamID="" StreamSrc="Src1" />
+      <OutStream Enc="AudioEnc1" InStreamIndex="0" InStreamType="Audio" Language="eng" OutStreamID="" StreamSrc="Src1" />
+    </Output>
+    <Source Location="\\fs\mediaeng\MP4\Juno.mp4" Name="Src1" />
+    <Credentials />
+  </Job>
+</JobDescr>
